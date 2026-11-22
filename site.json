@@ -425,7 +425,7 @@
       "featured": false,
       "demo": {
         "milestone": null,
-        "sha256": "a95355303b6ef53bf6f80b1683e43a6ff9b267145bed240d5d4237722a37282e",
+        "sha256": "1a4586839b7562f586f8f8afa89bd737f6d2ace3c332e01da812986e7b3657c3",
         "contains": "Level 1 demo: Monday, milk from Waitrose and Alex from school",
         "source_tape": "saffron-rush-demo.tap"
       },

@@ -4,16 +4,16 @@
   "title": "Saffron Rush",
   "machine": "ZX Spectrum 128K",
   "jsspeccy_machine": 128,
-  "tagline": "Monday afternoon in Saffron Walden, 1987: milk to fetch, Alex to collect at half past three, home for tea.",
-  "blurb": "Monday afternoon in Saffron Walden, 1987: milk to fetch, Alex to collect at half past three, home for tea. The whole town is yours to drive, with landmarks named as you pass, roadworks and temporary lights, queues at the pinch points, a stately colonel, horse riders and boy racers. Mind the clock!",
+  "tagline": "Half past two in Saffron Walden, and the list won't do itself.",
+  "blurb": "Half past two in Saffron Walden, and the list won't do itself. Read the Walden Vocal's front page, then drive the town's real streets to do the errands, fetch Alex from school at half past three and get home in time for tea. Five afternoons, Monday to Friday, and a perfect-day bonus for a clean run.",
   "controls": [
-    [
-      "Q / A",
-      "Faster / slower (reverse from a stop)"
-    ],
     [
       "O / P",
       "Turn left / right"
+    ],
+    [
+      "Q / A",
+      "Faster / slower (reverse from a stop)"
     ],
     [
       "SPACE",
@@ -41,35 +41,35 @@
     ]
   ],
   "release": {
-    "source_tape": "saffron-rush-m4-8defa47f.tap",
-    "sha256": "8defa47fdacedfa9fb6203f6476592af19192653e27ee52a7d8a3a67c95c03b2",
-    "size": 91681,
-    "milestone": 4,
-    "date": "2026-11-21"
+    "source_tape": "saffron-rush-m5.tap",
+    "sha256": "ac442ef852a9eb20423b14f70c23918a064c4c101585b57b81c7ccf45fb01303",
+    "size": 109379,
+    "milestone": 5,
+    "date": "2026-11-22"
   },
   "demo": {
     "src": "demo.bin",
-    "sha256": "a95355303b6ef53bf6f80b1683e43a6ff9b267145bed240d5d4237722a37282e",
-    "size": 103597,
+    "sha256": "1a4586839b7562f586f8f8afa89bd737f6d2ace3c332e01da812986e7b3657c3",
+    "size": 114094,
     "milestone": null,
     "source_tape": "saffron-rush-demo.tap",
     "contains": "Level 1 demo: Monday, milk from Waitrose and Alex from school"
   },
   "review": {
     "magazine": "INK & PAPER",
-    "overall": 55,
+    "overall": 60,
     "scores": {
-      "presentation": 50,
-      "graphics": 58,
-      "sound": 44,
-      "playability": 58,
-      "addictive_qualities": 57,
-      "overall": 55
+      "presentation": 55,
+      "graphics": 60,
+      "sound": 45,
+      "playability": 60,
+      "addictive_qualities": 63,
+      "overall": 60
     },
     "award": null,
-    "verdict": "A whole market town to potter round and a lovely idea at its heart, but it needs more polish before it earns its parking space. Mind how you go.",
+    "verdict": "",
     "quote": {
-      "text": "Over eight and a half minutes to load, so that's two cups of tea and a digestive",
+      "text": "The Walden Vocal front pages are the best bit",
       "reviewer": "Norm Crabtree"
     }
   },
@@ -80,11 +80,11 @@
     },
     {
       "role": "Design",
-      "name": "Dalex Software, game specification 2.8"
+      "name": "Dalex Software, game specification 2.12"
     },
     {
       "role": "Reviewed by",
-      "name": "Norm Crabtree, Baz Pocket and Prue Fairley for INK & PAPER"
+      "name": "Norm Crabtree, Prue Fairley and Kev Mallin for INK & PAPER"
     }
   ],
   "in_game_credits": [],
@@ -97,17 +97,17 @@
           320,
           240
         ],
-        "caption": "The Crocus Courier is furious about yellow lines. So is everyone with a car.",
-        "alt": "Saffron Rush screenshot: The Crocus Courier is furious about yellow lines. So is everyone with a car."
+        "caption": "A big red tower to stare at while the tape grinds on. Bring a flask.",
+        "alt": "Saffron Rush screenshot: A big red tower to stare at while the tape grinds on. Bring a flask."
       },
       {
         "src": "shots/shot-2.png",
         "size": [
-          320,
-          240
+          256,
+          192
         ],
-        "caption": "Half past two in the Market Square, and the clock is already running.",
-        "alt": "Saffron Rush screenshot: Half past two in the Market Square, and the clock is already running."
+        "caption": "Market day on the square: stalls everywhere and nowhere to park.",
+        "alt": "Saffron Rush screenshot: Market day on the square: stalls everywhere and nowhere to park."
       },
       {
         "src": "shots/shot-3.png",
@@ -115,8 +115,8 @@
           256,
           192
         ],
-        "caption": "St Mary's in its churchyard. Parking on the grass is not advised.",
-        "alt": "Saffron Rush screenshot: St Mary's in its churchyard. Parking on the grass is not advised."
+        "caption": "OOPS! The storm has dropped a tree across Victoria Avenue.",
+        "alt": "Saffron Rush screenshot: OOPS! The storm has dropped a tree across Victoria Avenue."
       },
       {
         "src": "shots/shot-4.png",
@@ -124,14 +124,14 @@
           320,
           240
         ],
-        "caption": "Milk got, crossed off and a hundred points banked. Now, where's Alex?",
-        "alt": "Saffron Rush screenshot: Milk got, crossed off and a hundred points banked. Now, where's Alex?"
+        "caption": "Home in time for tea, and the milk got home cold. Perfect!",
+        "alt": "Saffron Rush screenshot: Home in time for tea, and the milk got home cold. Perfect!"
       }
     ]
   },
   "source": {
     "repo": "danielvaughan/zx-saffron-rush",
-    "commit": "e25c663874d1a1d09dedb6a34b9882d12b916f63",
-    "kit": "game/media-kit/m4"
+    "commit": "33c065a8a33f80250b2db1a709ffbfe9ae97cc5a",
+    "kit": "game/media-kit/m5"
   }
 }
